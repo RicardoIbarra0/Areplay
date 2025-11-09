@@ -1,0 +1,5 @@
+id,name,email,role_id,role_name,status,email_verified_at,created_at,updated_at
+1,Administrador,admin@areplay.com,1,admin,,,"2025-10-01 17:49:40","2025-10-01 19:23:38"
+2,"Empleado Ejemplo",empleado@areplay.com,2,employee,,,"2025-10-01 17:49:40","2025-10-01 18:23:39"
+3,"Cajero Ejemplo",cajero@areplay.com,3,cashier,,,"2025-10-01 17:49:40","2025-10-01 17:49:40"
+4,Gabo,gabo@areplay.com,1,admin,,,"2025-10-01 20:28:13","2025-10-01 20:31:20"

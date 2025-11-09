@@ -1,0 +1,13 @@
+id,name,email,phone,ci,address,created_at,updated_at
+1,"Lois Pamela Barbosa Sanchez",cliente_1@sinemail.com,0986332861,3998937,Hernandarias,"2025-04-07 13:15:56","2025-04-07 13:15:56"
+2,"SIN NOMBRE",cliente_2@sinemail.com,,,,"2025-04-08 19:00:50","2025-04-08 19:00:50"
+3,"Sebastian Quintana",cliente_3@sinemail.com,"+595 985 251638",5069039,"Fernando de la mora","2025-04-30 12:47:16","2025-04-30 12:47:16"
+4,"Marcos Britos",cliente_4@sinemail.com,"0976 434777",7195910,Santani,"2025-05-13 13:51:48","2025-05-13 13:51:48"
+5,"Josias Sosa",cliente_5@sinemail.com,0983915728,4449803,Hernandarias,"2025-05-23 14:53:21","2025-05-23 14:53:21"
+6,"Rodrigo Báez Matto",cliente_6@sinemail.com,0985432811,6365351,Capiata,"2025-05-24 15:10:00","2025-05-24 15:10:00"
+7,"Aida Salinas",cliente_7@sinemail.com,0994838597,00000,"Ita-barrio el progreso","2025-06-07 14:51:25","2025-06-07 14:51:25"
+8,"Abigail Renee Flor",cliente_8@sinemail.com,0972989946,5636413,Paraguari,"2025-06-10 17:01:53","2025-06-10 17:01:53"
+9,"Fernando Argüello",cliente_9@sinemail.com,"0991 929083",,"Mariano Roque Alonso","2025-06-17 14:43:25","2025-06-17 14:43:25"
+10,"Cesar Hernán Cabaña Cuevas",cliente_10@sinemail.com,0974249738,4975937,Luque,"2025-07-19 17:44:51","2025-07-19 17:44:51"
+11,"Carlos Gonzales",cliente_11@sinemail.com,0984384319,,"Maria Auxiliadora","2025-08-13 16:39:13","2025-08-13 16:39:13"
+12,"Cristian Juarez",cliente_12@sinemail.com,"+54 9 11 6017 2356",33.607.331,Ypacarai,"2025-09-09 15:21:14","2025-09-09 15:21:14"

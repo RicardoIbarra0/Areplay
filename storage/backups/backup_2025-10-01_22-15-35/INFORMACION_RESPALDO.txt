@@ -1,0 +1,60 @@
+RESPALDO COMPLETO DEL SISTEMA DE VENTAS
+========================================
+
+Fecha de respaldo: 01/10/2025 22:15:35
+Sistema: Laravel - Sistema de Ventas
+
+CONTENIDO DEL RESPALDO:
+-----------------------
+
+1. BASE DE DATOS COMPLETA (SQLite):
+   - Archivo: database_backup_20251001_231454.sqlite
+   - Ubicación: storage/backups/
+   - Contiene: Todas las tablas y datos del sistema
+
+2. DATOS EXPORTADOS EN CSV:
+   
+   📦 products.csv (171 productos)
+   - ID, nombre, descripción, precio compra, precio venta, stock, categoría
+   - Todos tus productos con precios y cantidades actuales
+   
+   👥 customers.csv (12 clientes)
+   - ID, nombre, email, teléfono, CI, dirección
+   - Todos tus clientes registrados
+   
+   💰 sales.csv (579 ventas)
+   - ID, producto, cliente, usuario, cantidad, precios, fechas
+   - Historial completo de todas las ventas realizadas
+   
+   📄 invoices.csv (0 facturas)
+   - Facturas generadas (actualmente vacío)
+   
+   👤 users.csv (4 usuarios)
+   - ID, nombre, email, rol, estado
+   - Usuarios del sistema incluyendo a Gabo (administrador)
+   
+   💼 cash_closures.csv (0 cierres)
+   - Cierres de caja (actualmente vacío)
+
+INSTRUCCIONES PARA RESTAURAR:
+-----------------------------
+
+1. Para restaurar la base de datos completa:
+   - Copia database_backup_20251001_231454.sqlite
+   - Renómbralo a database.sqlite
+   - Colócalo en la carpeta database/
+
+2. Para importar datos específicos:
+   - Usa los archivos CSV individuales
+   - Ejecuta: php artisan import:exact-data-no-auto-increment
+
+NOTAS IMPORTANTES:
+------------------
+- Este respaldo contiene TODOS tus datos actuales
+- Los productos coinciden exactamente con tu sistema anterior
+- Las ventas están correctamente vinculadas a productos y clientes
+- El usuario "Gabo" está configurado como administrador
+- Todos los precios y cantidades están preservados
+
+¡TUS DATOS ESTÁN SEGUROS! 🔒
+
